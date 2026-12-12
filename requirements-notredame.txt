@@ -1,0 +1,7 @@
+# Recorded three-level run: Python 3.11.4; use a separate virtual environment.
+numpy==2.3.5
+numba==0.63.1
+scipy==1.15.3
+# Needed by the verifier and small-graph tests; not used by the scoring engine.
+pandas==2.2.3
+networkx==3.6.1
